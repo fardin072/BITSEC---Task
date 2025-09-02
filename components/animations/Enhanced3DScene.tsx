@@ -29,8 +29,6 @@ function CrystalFormation() {
             color="#8b5cf6"
             transparent
             opacity={0.7}
-            distort={0.3}
-            speed={2}
             roughness={0.4}
             metalness={0.8}
           />
@@ -44,8 +42,6 @@ function CrystalFormation() {
             color="#06b6d4"
             transparent
             opacity={0.6}
-            distort={0.2}
-            speed={1.5}
             roughness={0.3}
             metalness={0.9}
           />
@@ -59,8 +55,6 @@ function CrystalFormation() {
             color="#f59e0b"
             transparent
             opacity={0.5}
-            distort={0.4}
-            speed={1.8}
             roughness={0.2}
             metalness={0.7}
           />
@@ -219,8 +213,6 @@ function FloatingSpheres() {
               }
               transparent
               opacity={0.6 + Math.random() * 0.3}
-              distort={0.2 + Math.random() * 0.3}
-              speed={1 + Math.random()}
               roughness={Math.random() * 0.5}
               metalness={0.5 + Math.random() * 0.5}
             />
