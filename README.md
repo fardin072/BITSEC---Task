@@ -65,33 +65,7 @@ types/                # TypeScript definitions
 3. **Smart cache invalidation** with time-based expiration
 4. **Graceful error handling** with fallback to cached data
 
-## 🚀 **Getting Started**
 
-### **Prerequisites**
-- Node.js 18+ 
-- pnpm (recommended) or npm/yarn
-
-### **Installation**
-```bash
-# Clone the repository
-git clone <repository-url>
-cd user-management-app
-
-# Install dependencies
-pnpm install
-
-# Start development server
-pnpm dev
-```
-
-### **Available Scripts**
-```bash
-pnpm dev          # Start development server
-pnpm build        # Build for production
-pnpm start        # Start production server
-pnpm lint         # Run ESLint
-pnpm typecheck    # Run TypeScript compiler check
-```
 
 ## 🎮 **Features in Detail**
 
@@ -143,66 +117,6 @@ const { users, loading, error, refetch, cacheInfo } = useUsers()
 - `Pagination`: Smart pagination with ellipsis
 - `Loader`: Multiple loading variants
 
-## 🔧 **Configuration**
-
-### **Environment Variables**
-No environment variables required - uses public JSONPlaceholder API.
-
-### **Customization**
-- **Cache Duration**: Modify `CACHE_DURATION` in `lib/api.ts`
-- **Pagination Size**: Change default in `lib/constants.ts`
-- **3D Complexity**: Adjust models in `Enhanced3DScene.tsx`
-- **Colors & Themes**: Update `tailwind.config.js`
-
-## 📱 **Browser Support**
-- **Modern browsers** with ES2020+ support
-- **WebGL support** required for 3D features
-- **Mobile optimized** with touch interactions
-- **Graceful degradation** for older browsers
-
-## 🐛 **Debugging**
-
-### **Cache Debugging**
-```typescript
-import { devUtils, cacheUtils } from '@/lib/api'
-
-// Log cache information
-devUtils.logCacheInfo()
-
-// Force refresh all data
-await devUtils.forceRefresh()
-
-// Get cache status
-const info = cacheUtils.getCacheInfo()
-```
-
-### **Performance Monitoring**
-- Use React Developer Tools for component profiling
-- Monitor Network tab for API calls and caching behavior
-- Use the built-in Cache Manager for real-time cache status
-
-## 🚀 **Deployment**
-
-### **Build for Production**
-```bash
-pnpm build
-```
-
-### **Deploy Options**
-- **Vercel**: Optimized for Next.js applications
-- **Netlify**: Static site generation support
-- **Docker**: Containerized deployment
-- **Traditional hosting**: Any Node.js hosting provider
-
-## 🤝 **Contributing**
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
-
-## 📄 **License**
-MIT License - see LICENSE file for details
 
 ---
 
